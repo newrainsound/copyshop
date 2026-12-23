@@ -1,2 +1,2 @@
-# copyshop
-따라하기
+# test30
+test30 교육테스트
